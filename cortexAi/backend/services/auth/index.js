@@ -2,8 +2,10 @@ import express, { Router } from "express"
 import dotenv from "dotenv"
 import connectDB from "./config/db.js"
 import router from "./routes/auth.routes.js"
+import redis from "../../shared/redis/redis.js"
 
 dotenv.config()
+
 
 const port = process.env.PORT || 8001
 
