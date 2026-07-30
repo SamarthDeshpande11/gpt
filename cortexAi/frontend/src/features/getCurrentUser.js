@@ -1,9 +1,13 @@
+import { useDispatch } from "react-redux"
+import api from "../../utils/axios"
+
 const getCurrentUser=async()=>{
     try {
-        const {data}=await AudioParam.get("/api/me")
-        console.log(data)
+        const {data}=await api.get("/api/me")
+        return data
     } catch (error) {
         console.log(error)
+        return null
     }
 }
 
