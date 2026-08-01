@@ -1,9 +1,14 @@
 import React from 'react'
+import Nav from './Nav'
+import ChatInput from './ChatInput'
+import MessageList from './MessageList'
 
 function ChatArea() {
   return (
     <div className='flex-1 flex flex-col'>
-      ChatArea
+      <Nav/>
+      <MessageList />
+      <ChatInput/>
     </div>
   )
 }
